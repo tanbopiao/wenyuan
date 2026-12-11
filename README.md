@@ -88,3 +88,9 @@ MIT。方法论框架归功于上游项目与学术来源；代码为本项目�
 
 <p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
